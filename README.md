@@ -72,6 +72,7 @@ Four conformant, ready-to-browse bundles from the home repository, each with a s
 - [EchoesVault](https://github.com/psinetron/echoes-vault-opencode) - Persistent-memory plugin for OpenCode that stores its vault as an OKF-compliant bundle — one that doubles as a valid Obsidian vault. MIT.
 - [claude-mega-brain](https://github.com/guhcostan/claude-mega-brain) - Claude Code plugin that injects an OKF knowledge base at session start, with an agentic benchmark against Obsidian-plus-MCP setups. MIT.
 - [OWOX Model Canvas](https://github.com/OWOX/models) - Visual, Miro-like editor for data models that reads and writes OKF as its native format; the repo also publishes real bundles. Apache-2.0.
+- [Prisment](https://prisment.io/) - Free viewer and editor that opens an OKF bundle where it lives (read to v0.3, also v0.2 and v0.1) and shows each concept's type, status, trust tier, freshness and links in and out; review comments are saved as files in the folder. Runs in the browser and as a desktop app for macOS, Windows and Linux. Closed source.
 
 ## Articles & Guides
 
