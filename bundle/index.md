@@ -38,6 +38,7 @@ This bundle is an OKF v0.2 mirror of the [Awesome OKF](https://github.com/linyir
 - [EchoesVault](community-tools/echoesvault.md) - Persistent-memory plugin for OpenCode that stores its vault as an OKF-compliant bundle — one that doubles as a valid Obsidian vault. MIT.
 - [claude-mega-brain](community-tools/claude-mega-brain.md) - Claude Code plugin that injects an OKF knowledge base at session start, with an agentic benchmark against Obsidian-plus-MCP setups. MIT.
 - [OWOX Model Canvas](community-tools/owox-model-canvas.md) - Visual, Miro-like editor for data models that reads and writes OKF as its native format; the repo also publishes real bundles. Apache-2.0.
+- [OKF Todo](community-tools/okf-todo.md) - Windows desktop task manager that ships an OKF bundle describing its SQLite database (tables, relationships, integrity rules), so an AI assistant can read what the data means before it proposes changes; an optional local MCP server offers the writes as tools. MIT.
 
 ## Articles & Guides
 
